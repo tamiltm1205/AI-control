@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nilgiris AI Tourist Control Room",
+  "description": "A futuristic government-grade smart city dashboard for managing tourist flow and carrying capacity in the Nilgiris hill stations using real-time AI analytics and forecasting.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
